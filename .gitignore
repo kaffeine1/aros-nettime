@@ -1,0 +1,7 @@
+/build/
+/build-aarch64/
+/dist/
+*.o
+*.lha
+*.local.md
+.DS_Store
