@@ -110,6 +110,10 @@ The compilers are those of the AROS crosstools. An AROS binary has to
 match the system that runs it: the x86_64 build is for ABIv11 systems, and
 the i386 build is made with the AROS One SDK for ABIv0 systems.
 
+`scripts/package-aros.sh <lane> build/<lane> dist` makes the Aminet and
+AROS Archives archives of a build, with their readmes; it needs a real LhA
+encoder in `LHA`.
+
 ## License
 
 Copyright (c) 2026 Michele Dipace. GPL-3.0-or-later, see `LICENSE`. The
